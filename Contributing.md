@@ -9,7 +9,7 @@ _(we use yarn instead of npm)_
 
    We use _yalc_ to publish packages locally and import them in test projects (instead of pushing tons of pre-* packages). It provides better isolation than `yarn link`
 
-   `yarn global add yalc`
+   `sudo yarn global add yalc`
 
 3. Bootstrap packages 
 `yarn packages:bootstrap`
