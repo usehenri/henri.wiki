@@ -21,7 +21,7 @@ _(we use yarn instead of npm)_
 5. Link your global bin directory to your PATH
 
    Run `yarn global bin` to get the directory to manually add to your PATH
-   You might need to add `PATH="$PATH:$HOME/.yarn/bin"` to your .profile (Linux) and use `source .profile` to activate changes
+   You might need to add `PATH="$PATH:$HOME/.yarn/bin"` to your `.profile` (Linux) and use `source .profile` to activate changes
 
 6. Test your install
 
