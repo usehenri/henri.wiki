@@ -23,6 +23,13 @@ _(we use yarn instead of npm)_
    Run `yarn global bin` to get the directory to manually add to your PATH
    You might need to add `PATH="$PATH:$HOME/.yarn/bin"` to your `.profile` (Linux) and use `source .profile` to activate changes
 
+Something like this might do the job:
+
+```
+$ echo "PATH=\"\$PATH:\$HOME/.yarn/bin\"" >> $HOME/.profile && source $HOME/.profile
+```
+
+
 6. Test your install
 
    Try to create a new project with `henri new henri-test-project`
